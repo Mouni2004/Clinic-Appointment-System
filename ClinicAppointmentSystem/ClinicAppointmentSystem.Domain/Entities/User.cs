@@ -16,7 +16,7 @@ namespace ClinicAppointmentSystem.Domain.Entities
         public int UserId { get; set; }
         public string Username { get; set; }
         public string Email { get; set; }
-        public string PasswordHash { get; set; } 
+        public string PasswordHash { get; set; }
         public ICollection<UserRole> UserRoles { get; set; }
 
         [InverseProperty("Patient")] // Team this inverseProperty is used because user have 2 separate navigation properties pointing to same entity Appointment 
@@ -26,7 +26,7 @@ namespace ClinicAppointmentSystem.Domain.Entities
         [InverseProperty("Doctor")]
         public ICollection<Appointment> DoctorAppointments { get; set; }
 
-        
+
     }
 }
 

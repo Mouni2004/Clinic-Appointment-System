@@ -1,17 +1,20 @@
-﻿using ClinicAppointmentSystem.Domain.Enums;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using ClinicAppointmentSystem.Domain.Enums;
 
 namespace ClinicAppointmentSystem.Application.DTOs
 {
-    public class UserProfileDTO
+    public class UserProfileDto
     {
+        [Required]
         public int UserId { get; set; }
+
+        [Required, StringLength(50)]
         public string Username { get; set; }
+
+        [Required, EmailAddress]
         public string Email { get; set; }
+
         public List<UserRoleType> Roles { get; set; }
     }
 }

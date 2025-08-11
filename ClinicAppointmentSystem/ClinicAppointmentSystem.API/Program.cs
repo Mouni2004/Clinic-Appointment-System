@@ -41,6 +41,7 @@ namespace ClinicAppointmentSystem.API
                 });
 
             builder.Services.AddAuthorization();
+            
 
             // ?? Add Controllers & Swagger
             builder.Services.AddControllers();
@@ -53,6 +54,7 @@ namespace ClinicAppointmentSystem.API
                     Title = "Clinic API",
                     Version = "v1"
                 });
+                
 
                 // Automatically add "Bearer " prefix in Swagger
                 c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme

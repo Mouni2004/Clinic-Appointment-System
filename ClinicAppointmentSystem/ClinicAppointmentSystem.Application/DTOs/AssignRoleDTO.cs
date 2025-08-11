@@ -1,15 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.ComponentModel.DataAnnotations;
 using ClinicAppointmentSystem.Domain.Enums;
 
 namespace ClinicAppointmentSystem.Application.DTOs
 {
-    public class AssignRoleDTO
+    public class AssignRoleDto
     {
+        [Required(ErrorMessage = "UserId is required.")]
         public int UserId { get; set; }
-        public  UserRoleType Role { get; set; }
+
+        [Required(ErrorMessage = "Role is required.")]
+        public UserRoleType Role { get; set; }
     }
 }

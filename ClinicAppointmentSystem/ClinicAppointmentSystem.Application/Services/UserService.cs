@@ -1,6 +1,6 @@
 ﻿
 using ClinicAppointmentSystem.Application.DTOs;
-using ClinicAppointmentSystem.Application.DTOs.ClinicAppointmentSystem.DTOs;
+
 using ClinicAppointmentSystem.Application.Interfaces;
 using ClinicAppointmentSystem.Domain.Entities;
 using ClinicAppointmentSystem.Domain.Enums;
@@ -51,7 +51,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
                 {
                     Username = "Admin",
                     Email = "admin@clinic.com",
-                    PasswordHash = HashPassword("admin123"),
+                    PasswordHash = HashPassword("Clinic_app@123"),
                     UserRoles = new List<UserRole>
             {
                 new UserRole { Role = adminRole }
@@ -65,39 +65,35 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
 
 
 
-        public async Task RegisterPatientAsync(UserRegistrationDTO dto)
+     
+
+
+
+        public async Task RegisterUserAsync(UserRegistrationDto dto)
         {
-            var role = await GetOrCreateRoleAsync(UserRoleType.Patient);
+            var role = await GetOrCreateRoleAsync(dto.Role); // dto.Role could be "Doctor", "Patient", etc.
 
             var user = new User
             {
                 Username = dto.Username,
                 Email = dto.Email,
-                PasswordHash = HashPassword(dto.Password),
+                PasswordHash = dto.Password,
                 UserRoles = new List<UserRole> { new UserRole { Role = role } }
             };
 
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
         }
-
-        public async Task RegisterDoctorAsync(UserRegistrationDTO dto)
+        public async Task<bool> IsEmailTakenAsync(string email)
         {
-            var role = await GetOrCreateRoleAsync(UserRoleType.Doctor);
-
-            var user = new User
-            {
-                Username = dto.Username,
-                Email = dto.Email,
-                PasswordHash = HashPassword(dto.Password),
-                UserRoles = new List<UserRole> { new UserRole { Role = role } }
-            };
-
-            _context.Users.Add(user);
-            await _context.SaveChangesAsync();
+            return await _context.Users.AnyAsync(u => u.Email.ToLower() == email.ToLower());
         }
 
-        public async Task<string> LoginAsync(LoginDTO dto)
+
+        
+
+
+        public async Task<string> LoginAsync(LoginDto dto)
         {
             var user = await _context.Users
                 .Include(u => u.UserRoles)
@@ -132,7 +128,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
 
-        public async Task AssignRoleAsync(AssignRoleDTO dto)
+        public async Task AssignRoleAsync(AssignRoleDto dto)
         {
             var user = await _context.Users
                 .Include(u => u.UserRoles)
@@ -161,7 +157,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
         }
 
 
-        public async Task<UserProfileDTO> GetUserProfileAsync(string username)
+        public async Task<UserProfileDto> GetUserProfileAsync(string username)
         {
             var user = await _context.Users
                 .Include(u => u.UserRoles)
@@ -171,7 +167,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
             if (user == null)
                 throw new Exception("User not found");
 
-            return new UserProfileDTO
+            return new UserProfileDto
             {
                 UserId = user.UserId,
                 Username = user.Username,
@@ -180,14 +176,14 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
             };
         }
 
-        public async Task<List<UserProfileDTO>> GetAllUsersAsync()
+        public async Task<List<UserProfileDto>> GetAllUsersAsync()
         {
             var users = await _context.Users
                 .Include(u => u.UserRoles)
                 .ThenInclude(ur => ur.Role)
                 .ToListAsync();
 
-            return users.Select(user => new UserProfileDTO
+            return users.Select(user => new UserProfileDto
             {
                 UserId = user.UserId,
                 Username = user.Username,
@@ -209,6 +205,30 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
             }
             return role;
         }
+
+        public async Task DeleteUserAsync(int userId)
+        {
+            // Find the user with their related roles
+            var user = await _context.Users
+                .Include(u => u.UserRoles)
+                .FirstOrDefaultAsync(u => u.UserId == userId);
+
+            if (user == null)
+                throw new Exception("User not found");
+
+            // Remove related UserRoles first
+            if (user.UserRoles != null && user.UserRoles.Any())
+            {
+                _context.UserRoles.RemoveRange(user.UserRoles);
+            }
+
+            // Remove the user
+            _context.Users.Remove(user);
+
+            // Commit changes
+            await _context.SaveChangesAsync();
+        }
+
 
         private string HashPassword(string password)
         {

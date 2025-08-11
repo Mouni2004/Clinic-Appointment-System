@@ -15,11 +15,11 @@ namespace ClinicAppointmentSystem.Domain.Entities
         [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int Id { get; set; }
 
-        
+
         public int DoctorId { get; set; } //need to work
         public User Doctor { get; set; }
 
-        
+
         public int PatientId { get; set; }// need to work
         public User Patient { get; set; }
 

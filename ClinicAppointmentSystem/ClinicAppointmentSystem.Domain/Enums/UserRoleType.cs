@@ -8,8 +8,8 @@ namespace ClinicAppointmentSystem.Domain.Enums
 {
     public enum UserRoleType
     {
-        Admin=1,
-        Doctor=2,
-        Patient=3
+        Admin = 1,
+        Doctor = 2,
+        Patient = 3
     }
 }

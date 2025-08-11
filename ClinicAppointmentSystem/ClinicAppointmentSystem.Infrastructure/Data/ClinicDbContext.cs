@@ -14,9 +14,9 @@ namespace ClinicAppointmentSystem.Infrastructure.Data
 {
     public class ClinicDbContext : DbContext
     {
-        public ClinicDbContext(DbContextOptions<ClinicDbContext> options):base(options) { }
+        public ClinicDbContext(DbContextOptions<ClinicDbContext> options) : base(options) { }
 
-        
+
 
         public DbSet<User> Users { get; set; }
         public DbSet<Role> Roles { get; set; }
@@ -24,14 +24,14 @@ namespace ClinicAppointmentSystem.Infrastructure.Data
         public DbSet<Appointment> Appointments { get; set; }
         public DbSet<MedicalRecord> MedicalRecords { get; set; }
 
-        
+
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
 
-           
-            
+
+
 
             // Prevent duplicate user-role assignments
             modelBuilder.Entity<UserRole>()
@@ -51,7 +51,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Data
                 .HasOne(a => a.Doctor)
                 .WithMany(u => u.DoctorAppointments)
                 .HasForeignKey(a => a.DoctorId)
-                .OnDelete(DeleteBehavior.Restrict); 
+                .OnDelete(DeleteBehavior.Restrict);
 
             // USER (Patient) - APPOINTMENTS (One-to-Many)
             modelBuilder.Entity<Appointment>()
