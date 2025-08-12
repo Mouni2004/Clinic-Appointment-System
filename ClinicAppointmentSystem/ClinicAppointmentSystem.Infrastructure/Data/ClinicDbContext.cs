@@ -15,7 +15,7 @@ namespace ClinicAppointmentSystem.Infrastructure.Data
     public class ClinicDbContext : DbContext
     {
         public ClinicDbContext(DbContextOptions<ClinicDbContext> options) : base(options) { }
-
+        
 
 
         public DbSet<User> Users { get; set; }

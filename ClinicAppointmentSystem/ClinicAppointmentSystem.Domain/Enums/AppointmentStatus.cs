@@ -8,9 +8,9 @@ namespace ClinicAppointmentSystem.Domain.Enums
 {
     public enum AppointmentStatus
     {
-        Pending,
-        Accepted,
-        Rejected,
-        Completed
+        Pending = 1,
+        Accepted = 2,
+        Rejected = 3,
+        Completed = 4
     }
 }
