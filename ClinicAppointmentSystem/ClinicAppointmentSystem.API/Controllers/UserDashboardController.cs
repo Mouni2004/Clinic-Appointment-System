@@ -1,44 +1,35 @@
 ﻿using ClinicAppointmentSystem.Application.DTOs;
 using ClinicAppointmentSystem.Application.Interfaces;
-using ClinicAppointmentSystem.Infrastructure.Data;
 using ClinicAppointmentSystem.Domain.Enums;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System.Threading.Tasks;
-using Microsoft.EntityFrameworkCore;
 
 namespace ClinicAppointmentSystem.API.Controllers
 {
     [ApiController]
-   
+   // [Route("")]
     public class UserDashboardController : ControllerBase
     {
         private readonly IUserService _userService;
-       
 
         public UserDashboardController(IUserService userService)
         {
             _userService = userService;
-            
         }
 
         [HttpPost("register")]
         public async Task<IActionResult> RegisterUser([FromBody] UserRegistrationDto dto)
         {
-            if (await _userService.IsEmailTakenAsync(dto.Email))
+            if (await _userService.IsEmailUniqueAsync(dto.Email))
             {
-                return Conflict(new
+                return BadRequest(new
                 {
                     success = false,
-                    message = "Email is already registered."
+                    message = "Email already exists."
                 });
-             }
-
-
-           
-    
-
-                // Check if role is Doctor or Admin
+            }
+            // Check if role is Doctor or Admin
             if (dto.Role == UserRoleType.Doctor || dto.Role == UserRoleType.Admin)
             {
                 // Only allow if current user is admin
@@ -53,7 +44,6 @@ namespace ClinicAppointmentSystem.API.Controllers
                 if (dto.Role == 0) // assuming 0 is default / None
                     dto.Role = UserRoleType.Patient;
             }
-            
 
             await _userService.RegisterUserAsync(dto);
             return Ok(new
@@ -82,7 +72,7 @@ namespace ClinicAppointmentSystem.API.Controllers
                 success = true,
                 message = "Login successful",
                 token = token,
-                
+                // expiresIn = 7200 // seconds
             });
         }
 

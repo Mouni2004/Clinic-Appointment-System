@@ -27,7 +27,7 @@ namespace ClinicAppointmentSystem.Domain.Entities
 
         public AppointmentStatus Status { get; set; } = AppointmentStatus.Pending;  // Pending, Confirmed, Cancelled,Completed
 
-        public string Notes { get; set; }
+        public string? Notes { get; set; }
 
         public MedicalRecord MedicalRecord { get; set; }
     }

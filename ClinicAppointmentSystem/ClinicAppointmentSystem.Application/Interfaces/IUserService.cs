@@ -16,7 +16,8 @@ namespace ClinicAppointmentSystem.Application.Interfaces
 
         Task DeleteUserAsync(int userId);
 
-        Task<bool> IsEmailTakenAsync(string email);
+        Task<bool> IsEmailUniqueAsync(string email);
+
 
 
         Task<UserProfileDto> GetUserProfileAsync(string username);

@@ -7,9 +7,9 @@ using System.Threading.Tasks;
 
 namespace ClinicAppointmentSystem.API.Controllers
 {
-    
+    //[Authorize(Policy = "AdminOnly")]
     [ApiController]
-    [Route("")]
+    
     public class AdminDashboardController : ControllerBase
     {
         private readonly IUserService _userService;
@@ -19,7 +19,31 @@ namespace ClinicAppointmentSystem.API.Controllers
             _userService = userService;
         }
 
-       
+       /* [HttpPost("register/admin")]
+        //[Authorize(Roles = "Admin")]
+        public async Task<IActionResult> RegisterAdmin([FromBody] UserRegistrationDTO dto)
+        {
+            await _userService.RegisterAdminAsync(dto);
+            return Ok(new
+            {
+                success = true,
+                message = "Admin registered successfully",
+                //data = dto
+            });
+        }*/
+
+     /*   [HttpPost("register/doctor")]
+       // [Authorize(Roles = "Admin")]
+        public async Task<IActionResult> RegisterDoctor([FromBody] UserRegistrationDTO dto)
+        {
+            await _userService.RegisterDoctorAsync(dto);
+            return Ok(new
+            {
+                success = true,
+                message = "Doctor registered successfully",
+                //data = dto
+            });
+        }*/
 
         [Authorize(Roles = "Admin")]
         [HttpPost("assign-role")]
@@ -47,7 +71,30 @@ namespace ClinicAppointmentSystem.API.Controllers
             });
         }
 
-     
+      /*  [HttpPost("login")]
+        [AllowAnonymous]
+        public async Task<IActionResult> Login([FromBody] LoginDTO dto)
+        {
+            var token = await _userService.LoginAsync(dto);
+            if (token == null)
+            {
+                return Unauthorized(new
+                {
+                    success = false,
+                    message = "Invalid credentials"
+                });
+            }
+
+            return Ok(new
+            {
+                success = true,
+                message = "Login successful",
+                token = token,
+                expiresIn = 7200
+            });
+        }*/
+
+       // [Authorize(Roles = "Admin")]
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteUser(int id)
         {

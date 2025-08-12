@@ -1,4 +1,5 @@
 using ClinicAppointmentSystem.Application.Interfaces;
+using ClinicAppointmentSystem.Application.Services;
 using ClinicAppointmentSystem.Infrastructure.Data;
 using ClinicAppointmentSystem.Infrastructure.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -22,6 +23,14 @@ namespace ClinicAppointmentSystem.API
 
             // ?? Register Services
             builder.Services.AddScoped<IUserService, UserService>();
+            builder.Services.AddScoped<IAppointmentService, AppointmentService>();
+
+            builder.Services.AddControllers()
+    .AddJsonOptions(options =>
+    {
+        options.JsonSerializerOptions.ReferenceHandler = System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles;
+        options.JsonSerializerOptions.WriteIndented = true;
+    });
 
             // ?? JWT Authentication Configuration
             builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
@@ -54,7 +63,6 @@ namespace ClinicAppointmentSystem.API
                     Title = "Clinic API",
                     Version = "v1"
                 });
-                
 
                 // Automatically add "Bearer " prefix in Swagger
                 c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme

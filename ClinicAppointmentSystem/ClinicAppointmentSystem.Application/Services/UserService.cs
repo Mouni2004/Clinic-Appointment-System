@@ -65,7 +65,21 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
 
 
 
-     
+      /*  public async Task RegisterPatientAsync(UserRegistrationDTO dto)
+        {
+            var role = await GetOrCreateRoleAsync(UserRoleType.Patient);
+
+            var user = new User
+            {
+                Username = dto.Username,
+                Email = dto.Email,
+                PasswordHash = HashPassword(dto.Password),
+                UserRoles = new List<UserRole> { new UserRole { Role = role } }
+            };
+
+            _context.Users.Add(user);
+            await _context.SaveChangesAsync();
+        }*/
 
 
 
@@ -77,20 +91,32 @@ namespace ClinicAppointmentSystem.Infrastructure.Services
             {
                 Username = dto.Username,
                 Email = dto.Email,
-                PasswordHash = dto.Password,
+                PasswordHash= HashPassword(dto.Password),
                 UserRoles = new List<UserRole> { new UserRole { Role = role } }
             };
 
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
         }
-        public async Task<bool> IsEmailTakenAsync(string email)
+        public async Task<bool> IsEmailUniqueAsync(string email)
         {
             return await _context.Users.AnyAsync(u => u.Email.ToLower() == email.ToLower());
         }
+        /*  public async Task RegisterDoctorAsync(UserRegistrationDTO dto)
+          {
+              var role = await GetOrCreateRoleAsync(UserRoleType.Doctor);
 
+              var user = new User
+              {
+                  Username = dto.Username,
+                  Email = dto.Email,
+                  PasswordHash = HashPassword(dto.Password),
+                  UserRoles = new List<UserRole> { new UserRole { Role = role } }
+              };
 
-        
+              _context.Users.Add(user);
+              await _context.SaveChangesAsync();
+          }*/
 
 
         public async Task<string> LoginAsync(LoginDto dto)

@@ -1,8 +1,6 @@
 ﻿using ClinicAppointmentSystem.Domain.Enums;
 using System.ComponentModel.DataAnnotations;
 
-
-
 namespace ClinicAppointmentSystem.Application.DTOs
 {
     public class UserRegistrationDto
@@ -20,11 +18,9 @@ namespace ClinicAppointmentSystem.Application.DTOs
             @"^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$",
             ErrorMessage = "Password must be at least 8 characters long, include uppercase, lowercase, digit, and special character."
         )]
-        
-        public string Password { get; set; } = "Default@123";
+        public string Password { get; set; }
 
         [Required(ErrorMessage = "Role is required.")]
-        
         public UserRoleType Role { get; set; } = UserRoleType.Patient;
     }
 }
