@@ -11,10 +11,21 @@
 
   <ItemGroup>
     <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.8" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="Moq.AutoMock" Version="3.5.0" />
     <PackageReference Include="NUnit" Version="3.14.0" />
     <PackageReference Include="NUnit.Analyzers" Version="3.9.0" />
     <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicAppointmentSystem.API\ClinicAppointmentSystem.API.csproj" />
+    <ProjectReference Include="..\ClinicAppointmentSystem.Application\ClinicAppointmentSystem.Application.csproj" />
+    <ProjectReference Include="..\ClinicAppointmentSystem.Domain\ClinicAppointmentSystem.Domain.csproj" />
+    <ProjectReference Include="..\ClinicAppointmentSystem.Infrastructure\ClinicAppointmentSystem.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -25,7 +25,6 @@
     <ProjectReference Include="..\ClinicAppointmentSystem.Application\ClinicAppointmentSystem.Application.csproj" />
     <ProjectReference Include="..\ClinicAppointmentSystem.Domain\ClinicAppointmentSystem.Domain.csproj" />
     <ProjectReference Include="..\ClinicAppointmentSystem.Infrastructure\ClinicAppointmentSystem.Infrastructure.csproj" />
-    <ProjectReference Include="..\ClinicAppointmentSystem.Tests\ClinicAppointmentSystem.Tests.csproj" />
   </ItemGroup>
 
 </Project>

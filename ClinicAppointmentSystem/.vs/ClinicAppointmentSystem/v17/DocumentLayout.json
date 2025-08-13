@@ -1,62 +1,118 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\",
+  "WorkspaceRootPath": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.tests\\medicalrecordcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|solutionrelative:clinicappointmentsystem.tests\\medicalrecordcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\services\\medicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\services\\medicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|solutionrelative:clinicappointmentsystem.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|solutionrelative:clinicappointmentsystem.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.tests\\admindashboardcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|solutionrelative:clinicappointmentsystem.tests\\admindashboardcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\interfaces\\imedicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\interfaces\\imedicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.domain\\enums\\userroletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|solutionrelative:clinicappointmentsystem.domain\\enums\\userroletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.domain\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|solutionrelative:clinicappointmentsystem.domain\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\medicalrecordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\medicalrecordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\createmedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\createmedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\createmedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.infrastructure\\migrations\\20250812100715_clinicappointmentsystemmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|solutionrelative:clinicappointmentsystem.infrastructure\\migrations\\20250812100715_clinicappointmentsystemmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|solutionrelative:clinicappointmentsystem.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\controllers\\medicalrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\assignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\assignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.tests\\userdashboardcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|solutionrelative:clinicappointmentsystem.tests\\userdashboardcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.tests\\appointmentcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C703C83D-13EC-43B3-87EF-ECF3228B4766}|ClinicAppointmentSystem.Tests\\ClinicAppointmentSystem.Tests.csproj|solutionrelative:clinicappointmentsystem.tests\\appointmentcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\appointmentwithdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\appointmentwithdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.domain\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EBF1297-A4F3-4664-BB34-781CE8BD92D9}|ClinicAppointmentSystem.Domain\\ClinicAppointmentSystem.Domain.csproj|solutionrelative:clinicappointmentsystem.domain\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\s\\downloads\\project\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\clinicappointmentsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\clinicappointmentsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\userregistrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\userregistrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\updateappointmentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\updateappointmentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\medicalrecordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\medicalrecordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\interfaces\\imedicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\interfaces\\imedicalrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7070329-6C29-472F-B3F4-102BC2DA669F}|ClinicAppointmentSystem.Application\\ClinicAppointmentSystem.Application.csproj|solutionrelative:clinicappointmentsystem.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.api\\controllers\\appointmentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBADC9C7-D7AC-4BEE-8291-1C04BECC64D8}|ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj|solutionrelative:clinicappointmentsystem.api\\controllers\\appointmentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.infrastructure\\migrations\\20250812162115_clinicappointmentsystemmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|solutionrelative:clinicappointmentsystem.infrastructure\\migrations\\20250812162115_clinicappointmentsystemmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|c:\\users\\karri\\downloads\\simran\\project\\clinic-appointment-system_ttp2epmz2540_team-8\\clinicappointmentsystem\\clinicappointmentsystem.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15952B0C-CA1C-4FB1-8889-5A6CE33D11C2}|ClinicAppointmentSystem.Infrastructure\\ClinicAppointmentSystem.Infrastructure.csproj|solutionrelative:clinicappointmentsystem.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,15 +122,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:36:15.099Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Bookmark",
@@ -82,195 +155,354 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AppointmentStatus.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAAVAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "AdminDashboardControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\AdminDashboardControllerTests.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Tests\\AdminDashboardControllerTests.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\AdminDashboardControllerTests.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Tests\\AdminDashboardControllerTests.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAsAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T14:03:30.918Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserRoleType.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\UserRoleType.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Domain\\Enums\\UserRoleType.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\UserRoleType.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Domain\\Enums\\UserRoleType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T12:47:38.279Z",
+              "WhenOpened": "2025-08-13T05:08:59.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MedicalRecordController.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAAAJwAAAAJAAAAAAAAAA==",
+              "Title": "MedicalRecordControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\MedicalRecordControllerTests.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Tests\\MedicalRecordControllerTests.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\MedicalRecordControllerTests.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Tests\\MedicalRecordControllerTests.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwGEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:19:21.858Z",
+              "WhenOpened": "2025-08-13T05:15:51.635Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MedicalRecordService.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Services\\MedicalRecordService.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Services\\MedicalRecordService.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Services\\MedicalRecordService.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Services\\MedicalRecordService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAABIAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "AssignRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AssignRoleDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\AssignRoleDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AssignRoleDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\AssignRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:13:05.335Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ClinicDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:04:57.564Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IMedicalRecordService.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:12:19.622Z",
+              "WhenOpened": "2025-08-12T16:30:47.319Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "UpdateMedicalRecordDTO.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Domain\\Entities\\Appointment.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Entities\\Appointment.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Domain\\Entities\\Appointment.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:11:19.705Z",
+              "WhenOpened": "2025-08-12T17:27:26.759Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MedicalRecordResponseDTO.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CreateMedicalRecordDTO.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBMAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:10:56.438Z",
+              "WhenOpened": "2025-08-12T16:31:03.601Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Program.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Program.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Program.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAMAAAAAAAAAA==",
+              "Title": "UserProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UserProfileDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\UserProfileDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UserProfileDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\UserProfileDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAtwAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:04:38.307Z",
+              "WhenOpened": "2025-08-12T16:32:22.381Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "CreateMedicalRecordDTO.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\CreateMedicalRecordDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Title": "UserDashboardControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\UserDashboardControllerTests.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Tests\\UserDashboardControllerTests.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\UserDashboardControllerTests.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Tests\\UserDashboardControllerTests.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAkwIcAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:10:22.931Z",
+              "WhenOpened": "2025-08-12T17:49:19.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicalRecordController.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.API\\Controllers\\MedicalRecordController.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAcwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:27:30.745Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "20250812100715_ClinicAppointmentSystemMigration.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812100715_ClinicAppointmentSystemMigration.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812100715_ClinicAppointmentSystemMigration.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812100715_ClinicAppointmentSystemMigration.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812100715_ClinicAppointmentSystemMigration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Title": "UserDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\UserDashboardController.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Controllers\\UserDashboardController.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\UserDashboardController.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.API\\Controllers\\UserDashboardController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAA4wGYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:07:15.986Z",
+              "WhenOpened": "2025-08-12T16:27:49.709Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\appsettings.json",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\appsettings.json",
-              "RelativeToolTip": "ClinicAppointmentSystem.API\\appsettings.json",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAgAAACKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-12T10:05:46.547Z",
+              "Title": "AppointmentControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\AppointmentControllerTests.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Tests\\AppointmentControllerTests.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Tests\\AppointmentControllerTests.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Tests\\AppointmentControllerTests.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAKAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:33:52.688Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AppointmentService.cs",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Services\\AppointmentService.cs",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Services\\AppointmentService.cs",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Services\\AppointmentService.cs",
-              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Services\\AppointmentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.API\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAA2wHgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T10:05:22.349Z",
+              "WhenOpened": "2025-08-12T16:26:57.135Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "ClinicAppointmentSystem.API",
-              "DocumentMoniker": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj",
-              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj",
-              "ToolTip": "C:\\Users\\s\\Downloads\\Project\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj",
-              "RelativeToolTip": "ClinicAppointmentSystem.API\\ClinicAppointmentSystem.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-12T10:04:33.193Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\appsettings.json",
+              "RelativeToolTip": "ClinicAppointmentSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T16:19:48.419Z",
               "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 157,
-          "SelectedChildIndex": -1,
-          "Children": [
+            },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Domain\\Enums\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T17:09:36.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRegistrationDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UserRegistrationDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\UserRegistrationDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UserRegistrationDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\UserRegistrationDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:32:35.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppointmentWithDoctorDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AppointmentWithDoctorDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\AppointmentWithDoctorDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AppointmentWithDoctorDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\AppointmentWithDoctorDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:30:41.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateMedicalRecordDTO.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\UpdateMedicalRecordDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:32:14.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateAppointmentStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:31:57.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MedicalRecordResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\MedicalRecordResponseDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:31:43.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:31:31.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DoctorDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\DoctorDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\DoctorDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\DoctorDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\DoctorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:31:25.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AppointmentDto.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\DTOs\\AppointmentDto.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\DTOs\\AppointmentDto.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\DTOs\\AppointmentDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:30:33.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Interfaces\\IAppointmentService.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IAppointmentService.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Interfaces\\IAppointmentService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:29:37.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IMedicalRecordService.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Interfaces\\IMedicalRecordService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:29:17.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:29:09.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppointmentDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\AppointmentDashboard.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.API\\Controllers\\AppointmentDashboard.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.API\\Controllers\\AppointmentDashboard.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.API\\Controllers\\AppointmentDashboard.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAqwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:27:11.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250812162115_ClinicAppointmentSystemMigration.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812162115_ClinicAppointmentSystemMigration.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812162115_ClinicAppointmentSystemMigration.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812162115_ClinicAppointmentSystemMigration.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Infrastructure\\Migrations\\20250812162115_ClinicAppointmentSystemMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:21:16.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ClinicDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
+              "ToolTip": "C:\\Users\\karri\\Downloads\\Simran\\Project\\clinic-appointment-system_ttp2epmz2540_team-8\\ClinicAppointmentSystem\\ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem.Infrastructure\\Data\\ClinicDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:18:30.646Z",
+              "EditorCaption": ""
             }
           ]
         }
